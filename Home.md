@@ -306,7 +306,7 @@ Veremos un mensaje similar a: "WSL 2 requires an update to its kernel component.
 
 ![Image](https://github.com/dannylarrea/Laravel/blob/main/img-CLI.png)
 
-Una vez situados en la terminal de **Ubuntu-20.04** que se visualiza en la imagen anterior, nos situamos en la raíz del proyecto que queremos virtualizar y ya podemos empezar a utilizar [Laravel Sail](https://laravel.com/docs/8.x/sail)
+Una vez situados en la terminal de **Ubuntu-20.04** que se visualiza en la imagen anterior, nos situamos en la raíz del proyecto que queremos virtualizar y ya podemos empezar a utilizar [Laravel Sail](https://laravel.com/docs/8.x/sail).
 
 #### Referencias:
 - https://docs.microsoft.com/es-es/windows/wsl/install-win10
