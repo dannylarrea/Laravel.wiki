@@ -257,7 +257,7 @@ docker tag mailhog/mailhog dannylarrea/blog:mailhog
 docker push dannylarrea/blog:mailhog
 ```
 
-# Usar Laravel Sail en Windows(2021)
+# Usar Laravel Sail en Windows (2021)
 ### Activar características de Windows
 **Panel de control > Programas > Programas y características**
 - [x] Plataforma de máquina virtual
