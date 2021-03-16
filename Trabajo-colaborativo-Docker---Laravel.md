@@ -1,12 +1,15 @@
 Creamos un nuevo proyecto de Laravel
+
 ```composer create-project --prefer-dist laravel/laravel projectLaravel```
 
 Los siguientes se llevarán acabo dentro del directorio del nuevo proyecto ```/projectLaravel```
 
 Instalamos Sail
+
 ```composer require laravel/sail --dev```
 
 Publicamos el fichero ```docker-compose.yml``` en la raíz del proyecto
+
 ```php artisan sail:install```
 
 Si existe algún problema con la creación del fichero ```docker-compose.yml```, podemos crearlo manualmente. El contenido por defecto del fichero ```docker-compose.yml```, para empezar a trabajar, podría ser el siguiente:
