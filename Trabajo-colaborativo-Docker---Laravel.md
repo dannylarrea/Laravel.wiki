@@ -1,4 +1,3 @@
-```
 Creamos un nuevo proyecto de Laravel
 ```composer create-project --prefer-dist laravel/laravel projectLaravel```
 
@@ -72,6 +71,3 @@ volumes:
         driver: local
 ```
 
-
-
-```
