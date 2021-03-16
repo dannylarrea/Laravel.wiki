@@ -72,3 +72,4 @@ Si existe algún problema con la creación del fichero ```docker-compose.yml```,
         sailmysql:
             driver: local
 
+Finalmente, puede comenzar a navegar. Para continuar aprendiendo a usar Sail, continúe leyendo el resto de esta documentación:
