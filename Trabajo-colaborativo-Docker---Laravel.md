@@ -72,4 +72,5 @@ Si existe algún problema con la creación del fichero ```docker-compose.yml```,
         sailmysql:
             driver: local
 
-Finalmente, puede comenzar a navegar. Para continuar aprendiendo a usar Sail, continúe leyendo el resto de esta documentación:
+Finalmente, podemos empezar a visualizar el proyecto. Para iniciar todos los contenedores de Docker en segundo plano, puede iniciar Navegar en modo "segundo plano":
+```sail up -d```
