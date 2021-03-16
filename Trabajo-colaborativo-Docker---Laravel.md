@@ -2,7 +2,7 @@ Creamos un nuevo proyecto de Laravel
 
 > ```composer create-project --prefer-dist laravel/laravel projectLaravel```
 
-Los siguientes pasos se llevarán acabo dentro del directorio del nuevo proyecto ```/projectLaravel```
+**Los siguientes pasos se llevarán acabo dentro del directorio del nuevo proyecto ```/projectLaravel```**
 
 Instalamos Sail
 
