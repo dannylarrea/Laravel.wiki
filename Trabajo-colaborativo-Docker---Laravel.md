@@ -73,4 +73,5 @@ Si existe algún problema con la creación del fichero ```docker-compose.yml```,
             driver: local
 
 Finalmente, podemos empezar a visualizar el proyecto. Para iniciar todos los contenedores de Docker en segundo plano, puede iniciar Navegar en modo "segundo plano":
-```sail up -d```
+
+> ```sail up -d```
