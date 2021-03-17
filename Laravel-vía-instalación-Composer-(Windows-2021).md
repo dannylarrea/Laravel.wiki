@@ -2,7 +2,7 @@
 
 Instalar Composer: `https://getcomposer.org/download/`
 
-## Creación de un proyecto de Laravel
+## Creación de un proyecto de Laravel (**desde la terminal de VSC**)
 
 ```
 composer create-project laravel/laravel example-app
@@ -13,7 +13,7 @@ cd example-app
 ## Usar Laravel Sail en Windows
 
 
-# Instalación Docker macOS (2021)
+# Instalación Docker
 Descargamos Docker desde https://www.docker.com/ get-started
 Laravel Sail is a light-weight command-line interface for interacting with Laravel's default Docker development environment. Sail provides a great starting point for building a Laravel application using PHP, MySQL, and Redis without requiring prior Docker experience. https://laravel.com/docs/8.x/sail
 
