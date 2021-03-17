@@ -11,6 +11,13 @@ Instalamos Sail
 Publicamos el fichero ```docker-compose.yml``` en la raíz del proyecto
 
 > ```php artisan sail:install```
+PS C:\Users\danny.larrea\Documents\laravel> history
+
+  Id     Duration CommandLine
+  --     -------- -----------
+   1     2:52.885 composer create-project --prefer-dist laravel/laravel laravel
+   2        0.017 cd .\laravel\
+   3        8.720 composer require laravel/sail --dev
 
 Si existe algún problema con la creación del fichero ```docker-compose.yml```, podemos crearlo manualmente. El contenido por defecto del fichero ```docker-compose.yml```, para empezar a trabajar, podría ser el siguiente:
 
