@@ -10,6 +10,15 @@ En esencia, Sail es el archivo **docker-compose.yml** y la secuencia de comandos
 
 #### Una vez habilitado el WSL e instalado Composer, Ubuntu, Docker y Windows Terminal en nuestro PC Windows, ¿Cómo empiezo un proyecto de Laravel?
 
+Creación de un nuevo proyecto de Laravel (**desde la terminal de VSC**)
+
+Instalados [PHP](https://windows.php.net/download/) y Composer, se puede crear un nuevo proyecto de Laravel:
+
+```
+composer create-project laravel/laravel example-app
+
+cd example-app
+```
 
 
 ### Ejecución de ordenes de Sail
