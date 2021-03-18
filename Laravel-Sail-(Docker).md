@@ -1,8 +1,10 @@
-## Instalación Via Composer
+### Composer
 
 Instalar Composer: `https://getcomposer.org/download/`
 
-## Creación de un proyecto de Laravel (**desde la terminal de VSC**)
+### Creación de un proyecto de Laravel (**desde la terminal de VSC**)
+
+Instalados [PHP](https://windows.php.net/download/) y Composer, se puede crear un nuevo proyecto de Laravel:
 
 ```
 composer create-project laravel/laravel example-app
@@ -10,12 +12,20 @@ composer create-project laravel/laravel example-app
 cd example-app
 ```
 
-## Laravel Sail en Windows
+### Laravel Sail
+
+En esencia, Sail es el archivo **docker-compose.yml** y la secuencia de comandos que se almacenan en la raíz de su proyecto. El script `sail` (o `./vendor/bin/sail`) proporciona una CLI con métodos convenientes para interactuar con los contenedores de Docker definidos por el archivo `docker-compose.yml`.
+
+Laravel Sail es compatible con macOS, Linux y **Windows (a través de WSL2)**.
+
+#### Para usar **Laravel Sail** en **Windows** tendremos que aplicar en nuestros ordenadores Windows la siguiente configuración:
 
 Activar características de Windows
 **Panel de control > Programas > Programas y características**
 - [x] Plataforma de máquina virtual
 - [x] Subsistema de Windows para Linux
+
+![Programas y características](https://github.com/dannylarrea/Laravel/blob/main/resources/Desktop-screenshot.png)
 
 Desplegar WSL2
 1. Habilitar WSL en nuestro sistema.
