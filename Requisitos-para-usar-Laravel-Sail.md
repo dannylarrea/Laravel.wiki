@@ -45,6 +45,8 @@ Veremos un mensaje similar a: "WSL 2 requires an update to its kernel component.
 
 ![Image](https://pandorafms.com/blog/wp-content/uploads/2020/11/msedge_ohfI5OFpGm.png)
 
+### Ubuntu 20.04 LTS
+
 Descargamos **Ubuntu 20.04 LTS**.
 
 ![Image](https://github.com/dannylarrea/Laravel/blob/main/resources/3.png)
@@ -57,14 +59,16 @@ Definición de WSL 2 como versión predeterminada. Ejecutamos el siguiente coman
 
 ```wsl --set-default-version 2```
 
-#### Si no tenemos la aplicación **Windows Terminal** dentro de nuestro PC, lo instalamos:
+### Windows Terminal
+
+Si no tenemos la aplicación **Windows Terminal** dentro de nuestro PC, lo instalamos:
 
 ![Windows Terminal](https://github.com/dannylarrea/Laravel/blob/main/resources/9.png)
 
 Necesitaremos esta aplicación para ejecutar las ordenes (comandos) de Sail. `sudo ./vendor/bin/sail up -d`, `sudo ./vendor/bin/sail share`, `sudo ./vendor/bin/sail artisan make:controller AuthorController` ...
 
 
-#### Instalación de Docker
+### Instalación de Docker
 
 Descargamos Docker desde la web `https://www.docker.com/` y empezamos el proceso de instalación:
 
@@ -74,10 +78,7 @@ Una vez instalado **Docker Desktop**, abrimos el apartado de configuración sele
 
 ![Image](https://enriquecatala.com/img/posts/createblog/2.png)
 
-#### Referencias:
+### Referencias:
 - https://docs.microsoft.com/es-es/windows/wsl/install-win10
 - https://pandorafms.com/blog/es/wsl2/
 - https://enriquecatala.com/2020/05/28/Creating-my-new-blog-with-Jekyll.html
-
-
-
