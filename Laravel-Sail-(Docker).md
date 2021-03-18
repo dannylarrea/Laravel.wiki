@@ -27,24 +27,24 @@ Activar características de Windows
 
 ![Programas y características](https://github.com/dannylarrea/Laravel/blob/main/resources/Desktop-screenshot.png)
 
-Desplegar WSL2
-1. Habilitar WSL en nuestro sistema.
+Habilitar el Subsistema de Windows para Linux (**W**indows **S**ubsystem for **L**inux). La forma más sencilla es abrir una terminal de PowerShell como administrador:
+![PowerShell](https://github.com/dannylarrea/Laravel/blob/main/resources/2.png)
 
-La forma más sencilla es abrir una terminal de PowerShell como administrador y ejecutar:
+y ejecutar:
 
 ```dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart```
 
-No cerramos la terminal ni reiniciaremos aún.
+No cerramos la terminal ni reiniciaremos aún
 
-2. Habilitar la virtualización.
+Habilitar la virtualización
 
 Ejecutamos el siguiente comando en la terminal de PowerShell abierta como Admin.
 
 ```dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart```
 
-Ahora sí reiniciamos la máquina.
+Ahora sí reiniciamos la máquina
 
-3. Activamos WSL en su versión 2 como predeterminada.
+Activamos WSL en su versión 2 como predeterminada.
 
 Abrimos otra vez una terminal de PowerShell como administrador y ejecutamos:
 
@@ -54,15 +54,32 @@ Veremos un mensaje similar a: "WSL 2 requires an update to its kernel component.
 
 ![Image](https://pandorafms.com/blog/wp-content/uploads/2020/11/msedge_ohfI5OFpGm.png)
 
-4. Descargamos **Ubuntu 20.04 LTS**.
+Descargamos **Ubuntu 20.04 LTS**.
 
-![Image](https://pandorafms.com/blog/wp-content/uploads/2020/11/ApplicationFrameHost_uaQHv3GwZH.png)
+![Image](https://github.com/dannylarrea/Laravel/blob/main/resources/3.png)
 
-5. Definición de WSL 2 como versión predeterminada. Ejecutamos el siguiente comando en la PowerSell:
+Una vez descargado, lo iniciamos y indicamos el nombre y password que tendrá el usuario de la plataforma:
+
+![Ubuntu](https://github.com/dannylarrea/Laravel/blob/main/resources/6.png)
+
+Definición de WSL 2 como versión predeterminada. Ejecutamos el siguiente comando en la PowerSell:
 
 ```wsl --set-default-version 2```
 
-### Configuración de WSL Integration desde el Dashboard de Docker
+#### Si no tenemos la aplicación **Windows Terminal** dentro de nuestro PC, lo instalamos:
+
+![Windows Terminal](https://github.com/dannylarrea/Laravel/blob/main/resources/9.png)
+
+Necesitaremos esta aplicación para ejecutar las ordenes (comandos) de Sail. `sudo ./vendor/bin/sail up -d`, `sudo ./vendor/bin/sail share`, `sudo ./vendor/bin/sail artisan make:controller AuthorController` ...
+
+
+#### Instalación de Docker
+
+Descargamos Docker desde la web `https://www.docker.com/` y empezamos el proceso de instalación de Docker
+
+![Docker Desktop](https://github.com/dannylarrea/Laravel/blob/main/resources/6.png)
+
+Una vez instalado Docker Desktop, desde el apartado de configuración seleccionamos **WSL Integration** y realizamos el siguiente check
 
 ![Image](https://enriquecatala.com/img/posts/createblog/2.png)
 
