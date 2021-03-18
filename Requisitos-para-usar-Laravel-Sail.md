@@ -2,15 +2,6 @@
 
 Instalar Composer: `https://getcomposer.org/download/`
 
-### Creación de un proyecto de Laravel (**desde la terminal de VSC**)
-
-Instalados [PHP](https://windows.php.net/download/) y Composer, se puede crear un nuevo proyecto de Laravel:
-
-```
-composer create-project laravel/laravel example-app
-
-cd example-app
-```
 
 ### Laravel Sail
 
@@ -18,7 +9,7 @@ En esencia, Sail es el archivo **docker-compose.yml** y la secuencia de comandos
 
 Laravel Sail es compatible con macOS, Linux y **Windows (a través de WSL2)**.
 
-#### Para usar **Laravel Sail** en **Windows** tendremos que aplicar en nuestros ordenadores Windows la siguiente configuración:
+### Para usar **Laravel Sail** en **Windows** tendremos que configurarlos previamente
 
 Activar características de Windows
 **Panel de control > Programas > Programas y características**
