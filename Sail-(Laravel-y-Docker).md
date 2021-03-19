@@ -52,7 +52,7 @@ services:
         depends_on:
             - mysql
     mysql:
-        image: 'mysql:8.0'
+        image: 'mysql:8.0.4'
         ports:
             - '${FORWARD_DB_PORT:-3306}:3306'
         environment:
