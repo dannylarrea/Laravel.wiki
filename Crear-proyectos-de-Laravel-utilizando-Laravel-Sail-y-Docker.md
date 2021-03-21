@@ -2,11 +2,11 @@
 
 **Docker** es una herramienta para ejecutar aplicaciones y servicios en "contenedores" pequeños y livianos que no interfieren con el software o la configuración instalados en su computadora local. Esto significa que no hay que preocuparse por configurar herramientas de desarrollo complicadas como servidores web y bases de datos en nuestra computadora personal. Para comenzar, solo necesita instalar Docker Desktop.
 
-**Laravel Sail** es una interfaz de línea de comandos (CLI) liviana para interactuar con la configuración predeterminada de Docker de Laravel. Sail proporciona un excelente punto de partida para crear una aplicación Laravel usando PHP, MySQL y Redis sin requerir experiencia previa en Docker.
+**Laravel Sail** es una **interfaz de línea de comandos** (CLI) liviana para interactuar con la configuración predeterminada de Docker de Laravel. Sail proporciona un excelente punto de partida para crear una aplicación Laravel usando PHP, MySQL y Redis sin requerir experiencia previa en Docker. En esencia, **Sail** es el archivo **docker-compose.yml** y la secuencia de comandos que se almacenan en la raíz del proyecto de **Laravel**. El script `sail` (o `./vendor/bin/sail`) proporciona una CLI con métodos convenientes para interactuar con los contenedores de Docker definidos por el archivo **docker-compose.yml**.
 
-En esencia, **Sail** es el archivo **docker-compose.yml** y la secuencia de comandos que se almacenan en la raíz del proyecto de **Laravel**. El script `sail` (o `./vendor/bin/sail`) proporciona una CLI con métodos convenientes para interactuar con los contenedores de Docker definidos por el archivo **docker-compose.yml**.
+Una vez habilitado el WSL e instalado Composer, PHP , Ubuntu, Windows Terminal y Docker en nuestro PC Windows, **¿Cómo empiezo un proyecto de Laravel?**
 
-#### Una vez habilitado el WSL e instalado Composer, PHP , Ubuntu, Windows Terminal y Docker en nuestro PC Windows, **¿Cómo empiezo un proyecto de Laravel?**
+### Crear proyectos de Laravel utilizando Laravel Sail y Docker
 
 Creación de un nuevo proyecto de Laravel (**desde la terminal de VSC**)
 
