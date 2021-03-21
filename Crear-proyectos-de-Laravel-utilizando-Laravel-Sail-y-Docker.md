@@ -6,26 +6,19 @@
 
 Una vez habilitado el WSL e instalado Composer, PHP , Ubuntu, Windows Terminal y Docker en nuestro PC Windows, **¿Cómo empiezo un proyecto de Laravel?**
 
-### Crear proyectos de Laravel utilizando Laravel Sail y Docker
+## Crear proyectos de Laravel utilizando Laravel Sail y Docker
 
-Creación de un nuevo proyecto de Laravel (**desde la terminal de VSC**)
-
-Instalados [PHP](https://windows.php.net/download/) y Composer, se puede crear un nuevo proyecto de Laravel:
+Desde la terminal de Visual Studio Code (VSC) ejecutamos:
 
 ```
-composer create-project laravel/laravel example-app
+composer create-project --prefer-dist laravel/laravel example-app
 
 cd example-app
+
+composer require laravel/sail --dev
 ```
 
-
-### Ejecución de ordenes de Sail
-
-![Image](https://github.com/dannylarrea/Laravel/blob/main/img-CLI.png)
-
-Una vez situados en la terminal de **Ubuntu-20.04** que se visualiza en la imagen anterior, nos situamos en la raíz del proyecto que queremos virtualizar y ya podemos empezar a utilizar [Laravel Sail](https://laravel.com/docs/8.x/sail).
-
-> Creamos un archivo `docker-compose.yml` en la raíz de nuestro proyecto y procedemos a asignarle el siguiente contenido:
+Ahora creamos un archivo **docker-compose.yml** en la raíz de nuestro proyecto y añadimos como contenido las siguientes líneas:
 
 ```
 # For more information: https://laravel.com/docs/sail
@@ -84,3 +77,37 @@ volumes:
     sailmysql:
         driver: local
 ```
+
+Esta definición del **docker-compose.yml** descargará las siguientes imágenes:
+
+- image: sail-8.0/app
+- image: 'mysql:8.0.4'
+- image: phpmyadmin/phpmyadmin
+
+Estas imágenes nos proporcionarán los servicios que necesitamos para correr un proyecto de Laravel.
+
+**Especificaciones posteriores:**
+
+1. Dentro del fichero **docker-compose.yml** se ha de cambiar el nombre de la imagen asociada al servicio **phpmyadmin**:
+
+    `container_name: phpmyadmin` por `container_name: phpmyadmin_example-app # Cambiar example-app por el nombre del proyecto real`
+
+    > Si no se cambia puede ocasionar errores en el momento de levantar el contenedor.
+
+2. Dentro del fichero **.env** se ha de cambiar la variable **DB_HOST**.
+
+    `DB_HOST=127.0.0.1` por `DB_HOST=mysql`
+
+    > Si no se cambia ocasiona errores en el momento de usar la base de datos (**localhost:8081**).
+
+
+
+### Ejecución de ordenes de Sail
+
+![Image](https://github.com/dannylarrea/Laravel/blob/main/img-CLI.png)
+
+Una vez situados en la terminal de **Ubuntu-20.04** que se visualiza en la imagen anterior, nos situamos en la raíz del proyecto que queremos virtualizar y ya podemos empezar a utilizar [Laravel Sail](https://laravel.com/docs/8.x/sail).
+
+> Creamos un archivo `docker-compose.yml` en la raíz de nuestro proyecto y procedemos a asignarle el siguiente contenido:
+
+
