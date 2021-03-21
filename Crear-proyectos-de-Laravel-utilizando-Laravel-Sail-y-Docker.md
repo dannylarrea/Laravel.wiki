@@ -10,13 +10,18 @@ Una vez habilitado el WSL e instalado Composer, PHP , Ubuntu, Windows Terminal y
 
 Desde la terminal de Visual Studio Code (VSC) ejecutamos:
 
-```
-composer create-project --prefer-dist laravel/laravel example-app
+`composer create-project laravel/laravel example-app`
 
-cd example-app
+![Image](https://github.com/dannylarrea/Laravel/blob/main/resources/14.png)
 
-composer require laravel/sail --dev
-```
+`cd example-app`
+
+![Image](https://github.com/dannylarrea/Laravel/blob/main/resources/15.png)
+
+`composer require laravel/sail --dev`
+
+![Image](https://github.com/dannylarrea/Laravel/blob/main/resources/16.png)
+
 
 Ahora creamos un archivo **docker-compose.yml** en la raíz de nuestro proyecto y añadimos como contenido las siguientes líneas:
 
@@ -78,6 +83,8 @@ volumes:
         driver: local
 ```
 
+![Image](https://github.com/dannylarrea/Laravel/blob/main/resources/18.png)
+
 Esta definición del **docker-compose.yml** descargará las siguientes imágenes:
 
 - image: sail-8.0/app
@@ -90,7 +97,7 @@ Estas imágenes nos proporcionarán los servicios que necesitamos para correr un
 
 1. Dentro del fichero **docker-compose.yml** se ha de cambiar el nombre de la imagen asociada al servicio **phpmyadmin**:
 
-    `container_name: phpmyadmin` por `container_name: phpmyadmin_example-app # Cambiar example-app por el nombre del proyecto real`
+    `container_name: phpmyadmin` por `container_name: phpmyadmin_example-app # Cambiar example-app por el nombre real del proyecto`
 
     > Si no se cambia puede ocasionar errores en el momento de levantar el contenedor.
 
@@ -98,16 +105,36 @@ Estas imágenes nos proporcionarán los servicios que necesitamos para correr un
 
     `DB_HOST=127.0.0.1` por `DB_HOST=mysql`
 
-    > Si no se cambia ocasiona errores en el momento de usar la base de datos (**localhost:8081**).
+    > Si no se cambia ocasiona errores en el momento de usar la base de datos (localhost:8081).
 
 
 
-### Ejecución de ordenes de Sail
+## Sail: uso de la interfaz de línea de comandos (CLI)
 
-![Image](https://github.com/dannylarrea/Laravel/blob/main/img-CLI.png)
+Para ello abrimos **Windows PowerShell** > **Ubuntu-20.04**
 
-Una vez situados en la terminal de **Ubuntu-20.04** que se visualiza en la imagen anterior, nos situamos en la raíz del proyecto que queremos virtualizar y ya podemos empezar a utilizar [Laravel Sail](https://laravel.com/docs/8.x/sail).
+![Image](https://github.com/dannylarrea/Laravel/blob/main/resources/10.png)
 
-> Creamos un archivo `docker-compose.yml` en la raíz de nuestro proyecto y procedemos a asignarle el siguiente contenido:
+Una vez situados en la terminal de **Ubuntu-20.04** que se visualiza en la imagen anterior, nos situamos en la raíz del proyecto que queremos virtualizar  (`cd`) y ya podemos empezar a utilizar [Laravel Sail](https://laravel.com/docs/8.x/sail).
+
+- Para iniciar todos los contenedores de Docker en segundo plano, iniciamos Sail en modo "detached" (_separado/segundo plano_):
+    
+    `sudo ./vendor/bin/sail up -d`
+
+- Para detener todos los contenedores, simplemente presionamos **Control + C** para detener la ejecución del contenedor. O, si los contenedores se ejecutan en segundo plano, puede usar el comando `down`:
+
+    `sudo ./vendor/bin/sail down`
 
 
+- Para compartir el proyecto, podemos usar el comando `share`. Después de ejecutar este comando, se emitirá una URL random _laravel-sail.site_ que podemos usar para acceder a la aplicación:
+
+    `sudo ./vendor/bin/sail share`
+
+
+    Si deseamos elegir el subdominio para el sitio compartido, podemos proporcionar la opción `subdomain` al ejecutar el comando `share`:
+
+    `sudo ./vendor/bin/sail share --subdomain=my-sail-site`
+
+- Podemos utilizar los comandos que ya conocemos: `php artisan make:model ...`, `php artisan make: controller ...`, `php artisan migrate`, etc. Para ello tenemos que usar `sudo ./vendor/bin/sail ...` en lugar de `php`.
+
+    Por ejemplo: `sudo ./vendor/bin/sail artisan make:model ...`, `sudo ./vendor/bin/sail artisan make: controller ...`, `sudo ./vendor/bin/sail artisan migrate`, etc.
