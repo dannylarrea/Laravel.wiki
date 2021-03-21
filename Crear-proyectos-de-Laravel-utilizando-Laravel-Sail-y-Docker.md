@@ -164,7 +164,7 @@ Podemos eliminar, **de todos los contenedores (Containers / Apps)**, las imágen
 
 ![Image](https://github.com/dannylarrea/Laravel/blob/main/resources/22.png)
 
-Y, después eliminamos la imagen (Images) asociada al **mysql 8.0.4**:
+Después eliminamos **la imagen (Images)** asociada al **mysql 8.0.4**:
 
 ![Image](https://github.com/dannylarrea/Laravel/blob/main/resources/23.png)
 
@@ -172,4 +172,4 @@ Y volvemos a levantar los servicios asociados al proyecto en el cual estamos tra
 
 `sudo ./vendor/bin/sail up -d`
 
-Si en este último paso surge algún error, lo conveniente es cerrar la pestaña del terminal en la que estamos trabajando (Ubuntu-20.04), abrirla nuevamente y levantar los servicios.
+Si en este último paso surge algún error, lo conveniente es cerrar la pestaña del terminal en la cual estamos trabajando (Ubuntu-20.04), abrirla nuevamente e intentar levantar los servicios nuevamente.
