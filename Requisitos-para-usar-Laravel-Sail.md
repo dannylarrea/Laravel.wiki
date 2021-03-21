@@ -1,6 +1,7 @@
 ### Composer
 
-Instalar Composer: `https://getcomposer.org/download/`
+Instalar Composer: `https://getcomposer.org/download/` y [PHP](https://windows.php.net/download/). Este último recurso, a estas alturas del curso, ya suele estar instalado: `php --version`.
+
 
 
 ### Laravel Sail
