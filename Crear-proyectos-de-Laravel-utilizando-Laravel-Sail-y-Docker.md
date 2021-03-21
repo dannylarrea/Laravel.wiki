@@ -4,11 +4,9 @@
 
 **Laravel Sail** es una interfaz de línea de comandos (CLI) liviana para interactuar con la configuración predeterminada de Docker de Laravel. Sail proporciona un excelente punto de partida para crear una aplicación Laravel usando PHP, MySQL y Redis sin requerir experiencia previa en Docker.
 
-#### Laravel Sail
+En esencia, **Sail** es el archivo **docker-compose.yml** y la secuencia de comandos que se almacenan en la raíz del proyecto de **Laravel**. El script `sail` (o `./vendor/bin/sail`) proporciona una CLI con métodos convenientes para interactuar con los contenedores de Docker definidos por el archivo **docker-compose.yml**.
 
-En esencia, Sail es el archivo **docker-compose.yml** y la secuencia de comandos que se almacenan en la raíz del proyecto en el cual estamos trabajando. El script `sail` (o `./vendor/bin/sail`) proporciona una CLI con métodos convenientes para interactuar con los contenedores de Docker definidos por el archivo `docker-compose.yml`.
-
-#### Una vez habilitado el WSL e instalado Composer, Ubuntu, Docker y Windows Terminal en nuestro PC Windows, ¿Cómo empiezo un proyecto de Laravel?
+#### Una vez habilitado el WSL e instalado Composer, PHP , Ubuntu, Windows Terminal y Docker en nuestro PC Windows, **¿Cómo empiezo un proyecto de Laravel?**
 
 Creación de un nuevo proyecto de Laravel (**desde la terminal de VSC**)
 
