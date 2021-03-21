@@ -108,7 +108,6 @@ Estas imágenes nos proporcionarán los servicios que necesitamos para correr un
     > Si no se cambia ocasiona errores en el momento de usar la base de datos (localhost:8081).
 
 
-
 ## Sail: uso de la interfaz de línea de comandos (CLI)
 
 Para ello abrimos **Windows PowerShell** > **Ubuntu-20.04**
@@ -135,6 +134,42 @@ Una vez situados en la terminal de **Ubuntu-20.04** que se visualiza en la image
 
     `sudo ./vendor/bin/sail share --subdomain=my-sail-site`
 
-- Podemos utilizar los comandos que ya conocemos: `php artisan make:model ...`, `php artisan make: controller ...`, `php artisan migrate`, etc. Para ello tenemos que usar `sudo ./vendor/bin/sail ...` en lugar de `php`.
+- Podemos utilizar los comandos que ya conocemos:
 
-    Por ejemplo: `sudo ./vendor/bin/sail artisan make:model ...`, `sudo ./vendor/bin/sail artisan make: controller ...`, `sudo ./vendor/bin/sail artisan migrate`, etc.
+    `php artisan make:model ...`
+
+    `php artisan make: controller ...`
+
+    `php artisan migrate`
+
+    ...
+
+    Para ello tenemos que usar `sudo ./vendor/bin/sail ...` en lugar de `php`. Por ejemplo:
+
+    `sudo ./vendor/bin/sail artisan make:model ... -mcr`
+
+    `sudo ./vendor/bin/sail artisan make: controller ...`
+    
+    `sudo ./vendor/bin/sail artisan migrate`
+
+    ...
+
+### Errores frecuentes
+
+Si al entrar a localhost:8081 existe algún problema, por ejemplo:
+
+![Image](https://github.com/dannylarrea/Laravel/blob/main/resources/21.png)
+
+Podemos eliminar, **de todos los contenedores (Containers / Apps)**, las imágenes asociadas al **mysql:8.0.4**, por ejemplo:
+
+![Image](https://github.com/dannylarrea/Laravel/blob/main/resources/22.png)
+
+Y, después eliminamos la imagen (Images) asociada al **mysql 8.0.4**:
+
+![Image](https://github.com/dannylarrea/Laravel/blob/main/resources/23.png)
+
+Y volvemos a levantar los servicios asociados al proyecto en el cual estamos trabajando: 
+
+`sudo ./vendor/bin/sail up -d`
+
+Si en este último paso surge algún error, lo conveniente es cerrar la pestaña del terminal en la que estamos trabajando (Ubuntu-20.04), abrirla nuevamente y levantar los servicios.
