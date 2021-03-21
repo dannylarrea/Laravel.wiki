@@ -172,4 +172,6 @@ Y volvemos a levantar los servicios asociados al proyecto en el cual estamos tra
 
 `sudo ./vendor/bin/sail up -d`
 
-Si en este último paso surge algún error, lo conveniente es cerrar la pestaña del terminal en la cual estamos trabajando (Ubuntu-20.04), abrirla nuevamente e intentar levantar los servicios nuevamente.
+Si en este último paso surge algún error, lo conveniente es cerrar la **terminal de Ubuntu-20.04** en la cual estamos trabajando, abrirla nuevamente e intentar levantar los servicios.
+
+`sudo ./vendor/bin/sail up -d`
