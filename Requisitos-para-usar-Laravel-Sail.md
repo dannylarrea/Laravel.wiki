@@ -1,6 +1,6 @@
 ### Composer
 
-Instalar Composer: `https://getcomposer.org/download/` y [PHP](https://windows.php.net/download/). Este último recurso, a estas alturas del curso, ya suele estar instalado: `php --version`.
+Instalar Composer: [https://getcomposer.org/download/](https://getcomposer.org/download/) y [PHP](https://windows.php.net/download/). Este último recurso, a estas alturas del curso, ya suele estar instalado. Se puede observar la versión ejecutando: `php --version`.
 
 
 
