@@ -48,32 +48,32 @@ Descargamos **Ubuntu 20.04 LTS** de Microsoft Store.
 
 ![Image](https://github.com/dannylarrea/Laravel/blob/main/resources/3.png)
 
-Una vez descargado, lo iniciamos y indicamos el nombre y password que tendrá el usuario de la plataforma:
+Una vez descargado, lo iniciamos y indicamos **username** y **password**:
 
-![Ubuntu](https://github.com/dannylarrea/Laravel/blob/main/resources/6.png)
+![Ubuntu](https://github.com/dannylarrea/Laravel/blob/main/resources/4.png)
 
-Definición de WSL 2 como versión predeterminada. Ejecutamos el siguiente comando en la PowerSell:
+**Definición de WSL 2 como versión predeterminada.** Ejecutamos el siguiente comando en la PowerSell:
 
 ```wsl --set-default-version 2```
 
 ### Windows Terminal
 
-Si no tenemos la aplicación **Windows Terminal** dentro de nuestro PC, lo instalamos:
+Si no tenemos la aplicación **Windows Terminal** dentro de nuestro PC, la instalamos:
 
 ![Windows Terminal](https://github.com/dannylarrea/Laravel/blob/main/resources/9.png)
 
-Necesitaremos esta aplicación para ejecutar las ordenes (comandos) de Sail. `sudo ./vendor/bin/sail up -d`, `sudo ./vendor/bin/sail share`, `sudo ./vendor/bin/sail artisan make:controller AuthorController` ...
+Necesitaremos esta aplicación para ejecutar las ordenes de Sail, por ejemplo: `sudo ./vendor/bin/sail up -d`, `sudo ./vendor/bin/sail share`, `sudo ./vendor/bin/sail artisan make:controller RandomController`, ...
 
 
 ### Instalación de Docker
 
-Descargamos Docker desde la web `https://www.docker.com/` y empezamos el proceso de instalación:
+Descargamos Docker desde la web https://www.docker.com/ y empezamos el proceso de instalación:
 
-![Docker Desktop](https://github.com/dannylarrea/Laravel/blob/main/resources/6.png)
+![Docker Desktop](https://github.com/dannylarrea/Laravel/blob/main/resources/8.png)
 
 Una vez instalado **Docker Desktop**, abrimos el apartado de configuración seleccionamos **WSL Integration** y asignamos el siguiente check:
 
-![Image](https://enriquecatala.com/img/posts/createblog/2.png)
+![Image](https://enriquecatala.com/img/posts/createblog/12.png)
 
 ### Referencias:
 - https://docs.microsoft.com/es-es/windows/wsl/install-win10
