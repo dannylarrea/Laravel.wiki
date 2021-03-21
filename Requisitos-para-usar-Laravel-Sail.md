@@ -1,14 +1,20 @@
-### Composer
-
-Instalar Composer: [https://getcomposer.org/download/](https://getcomposer.org/download/) y [PHP](https://windows.php.net/download/). Este último recurso, a estas alturas del curso, ya suele estar instalado. Se puede observar la versión ejecutando: `php --version`.
-
-
-
 ### Laravel Sail
 
 En esencia, **Sail** es el archivo **docker-compose.yml** y la secuencia de comandos que se almacenan en la raíz del proyecto de **Laravel**. El script `sail` (o `./vendor/bin/sail`) proporciona una CLI con métodos convenientes para interactuar con los contenedores de Docker definidos por el archivo **docker-compose.yml**.
 
 Laravel Sail es compatible con macOS, Linux y Windows (a través de WSL2).
+
+Necesitaremos tener instalados/configurados, dentro de nuestro PC, los siguientes elementos:
+1. Composer y PHP
+2. Configurar Windows para usar Sail
+3. Ubuntu 20.04 LTS
+4. Windows Terminal
+5. Docker
+
+### Composer y PHP
+
+Instalar Composer: [https://getcomposer.org/download/](https://getcomposer.org/download/) y [PHP](https://windows.php.net/download/). Este último recurso, a estas alturas del curso, ya suele estar instalado. Se puede observar la versión ejecutando: `php --version`.
+
 
 ### Para usar **Laravel Sail** en **Windows** tendremos que configurarlos previamente
 
@@ -73,7 +79,7 @@ Descargamos Docker desde la web https://www.docker.com/ y empezamos el proceso d
 
 Una vez instalado **Docker Desktop**, abrimos el apartado de configuración seleccionamos **WSL Integration** y asignamos el siguiente check:
 
-![Image](https://enriquecatala.com/img/posts/createblog/12.png)
+![Image](https://github.com/dannylarrea/Laravel/blob/main/resources/12.png)
 
 ### Referencias:
 - https://docs.microsoft.com/es-es/windows/wsl/install-win10
