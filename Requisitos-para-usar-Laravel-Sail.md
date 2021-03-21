@@ -6,49 +6,45 @@ Instalar Composer: [https://getcomposer.org/download/](https://getcomposer.org/d
 
 ### Laravel Sail
 
-En esencia, Sail es el archivo **docker-compose.yml** y la secuencia de comandos que se almacenan en la raíz de su proyecto. El script `sail` (o `./vendor/bin/sail`) proporciona una CLI con métodos convenientes para interactuar con los contenedores de Docker definidos por el archivo `docker-compose.yml`.
+En esencia, **Sail** es el archivo **docker-compose.yml** y la secuencia de comandos que se almacenan en la raíz del proyecto de **Laravel**. El script `sail` (o `./vendor/bin/sail`) proporciona una CLI con métodos convenientes para interactuar con los contenedores de Docker definidos por el archivo **docker-compose.yml**.
 
-Laravel Sail es compatible con macOS, Linux y **Windows (a través de WSL2)**.
+Laravel Sail es compatible con macOS, Linux y Windows (a través de WSL2).
 
 ### Para usar **Laravel Sail** en **Windows** tendremos que configurarlos previamente
 
-Activar características de Windows
+Activar características de Windows:
 **Panel de control > Programas > Programas y características**
 - [x] Plataforma de máquina virtual
 - [x] Subsistema de Windows para Linux
 
 ![Programas y características](https://github.com/dannylarrea/Laravel/blob/main/resources/Desktop-screenshot.png)
 
-Habilitar el Subsistema de Windows para Linux (**W**indows **S**ubsystem for **L**inux). La forma más sencilla es abrir una terminal de PowerShell como administrador:
+**Habilitar el Subsistema de Windows para Linux (**W**indows **S**ubsystem for **L**inux).** La forma más sencilla es abrir una terminal de PowerShell como administrador:
 ![PowerShell](https://github.com/dannylarrea/Laravel/blob/main/resources/2.png)
 
 y ejecutar:
 
 ```dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart```
 
-No cerramos la terminal ni reiniciaremos aún
+No cerramos la terminal ni reiniciaremos aún.
 
-Habilitar la virtualización
-
-Ejecutamos el siguiente comando en la terminal de PowerShell abierta como Admin.
+**Habilitar la virtualización.** Ejecutamos el siguiente comando en la terminal de PowerShell abierta como Admin.
 
 ```dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart```
 
-Ahora sí reiniciamos la máquina
+Ahora sí reiniciamos la máquina.
 
-Activamos WSL en su versión 2 como predeterminada.
-
-Abrimos otra vez una terminal de PowerShell como administrador y ejecutamos:
+**Activamos WSL en su versión 2 como predeterminada.** Abrimos otra vez una terminal de PowerShell como administrador y ejecutamos:
 
 ```wsl --set-default-version 2```
 
-Veremos un mensaje similar a: "WSL 2 requires an update to its kernel component. For information, please visit https://aka.ms/wsl2kernel". Vamos a la URL y descargamos el paquete siguiendo los pasos del asistente, el típico siguiente – siguiente.
+Veremos un mensaje similar a: "_WSL 2 requires an update to its kernel component. For information, please visit https://aka.ms/wsl2kernel_". Vamos a la URL y descargamos el paquete siguiendo los pasos del asistente, el típico siguiente – siguiente.
 
 ![Image](https://pandorafms.com/blog/wp-content/uploads/2020/11/msedge_ohfI5OFpGm.png)
 
 ### Ubuntu 20.04 LTS
 
-Descargamos **Ubuntu 20.04 LTS**.
+Descargamos **Ubuntu 20.04 LTS** de Microsoft Store.
 
 ![Image](https://github.com/dannylarrea/Laravel/blob/main/resources/3.png)
 
