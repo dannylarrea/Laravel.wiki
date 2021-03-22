@@ -120,7 +120,7 @@ Una vez situados en la terminal de **Ubuntu-20.04** que se visualiza en la image
     
     `sudo ./vendor/bin/sail up -d`
 
-- Para detener todos los contenedores, simplemente presionamos **Control + C** para detener la ejecución del contenedor. O, si los contenedores se ejecutan en segundo plano, puede usar el comando `down`:
+- Para detener todos los contenedores, si los contenedores se ejecutan en segundo plano, puede usar el comando `down`:
 
     `sudo ./vendor/bin/sail down`
 
