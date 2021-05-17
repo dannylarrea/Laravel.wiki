@@ -137,8 +137,8 @@ git push -u origin master
 
 ```
 
+Otros:
 ```
-otros:
-
-rm -rf directorio
+//eliminar directorio y contenidos de este
+rm -rf nombre_directorio
 ```
