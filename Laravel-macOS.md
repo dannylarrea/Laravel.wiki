@@ -106,13 +106,15 @@ https://laravel.com/docs/8.x/migrations#running-migrations
 > `use Illuminate\Support\Facades\DB;`
 
 **Error 4. Al crear las migraciones (migrations), se ha de haber creado antes la base de datos en phpMyAdmin**
+
+**Error 5. The stream or file “/storage/logs/laravel.log” could not be opened: failed to open stream: Permission denied**
+
 > ```
 > // Permisos (chmod ...) a los directorios:`
 > chmod -R 775 resources/
 > chmod -R 777 storage/
 > ```
 
-**Error 5. The stream or file “/storage/logs/laravel.log” could not be opened: failed to open stream: Permission denied**
 
 **Error 6. Access denied for user root@localhost | PHP | Laravel (Connection refused)**
 > Crear un usuario específico para la base de datos que se está usando (p. ex.: `danny`) y en el fichero `.env` asignar el host de la base de datos correctamente (en mi caso `DB_HOST=192.168.64.2`)
