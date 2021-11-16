@@ -106,6 +106,8 @@ https://laravel.com/docs/8.x/migrations#running-migrations
 > `use Illuminate\Support\Facades\DB;`
 
 **Error 4. The stream or file “/storage/logs/laravel.log” could not be opened: failed to open stream: Permission denied**
+
+**Error 5. Al crear las migraciones (migrations), se ha de haber creado antes la base de datos en phpMyAdmin**
 > ```
 > // Permisos (chmod ...) a los directorios:`
 > chmod -R 775 resources/
@@ -120,24 +122,10 @@ https://laravel.com/docs/8.x/migrations#running-migrations
 
 # Subir un proyecto local a GitHub
 ### desde la web de github
-Creamos un nuevo repositorio en <https://github.com>. Le damos nombre, descripción, seleccionamos si va a ser un proyecto publico o privado si es el caso, y dejamos el check de crear README sin marcar.
-Le damos a __crear repositorio__ y con esto ya tenemos el repositorio donde alojaremos nuestro proyecto.
-### desde la terminal del equipo donde esta el proyecto que queremos subir a github
-Nos vamos a la carpeta del proyecto y ejecutamos estos comandos.
-```
-git init
+Creamos un nuevo repositorio en <https://github.com>. Le damos nombre, descripción, seleccionamos si va a ser un proyecto publico o privado si es el caso, y dejamos el check de crear README **sin marcar**. Al crear el repositorio GitHub nos indica una serie de comandos que hay que ejecutar para subir el proyecto local al repositorio creado.
 
-git add .
 
-git commit -m "first commit"
-
-git remote add origin https://github.com/NOMBRE_USUARIO/NOMBRE_PROYECTO.git
-
-git push -u origin master
-
-```
-
-Otros:
+## Cosas de interés
 ```
 //eliminar directorio y contenidos de este
 rm -rf nombre_directorio
