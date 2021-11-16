@@ -114,10 +114,10 @@ https://laravel.com/docs/8.x/migrations#running-migrations
 > chmod -R 777 storage/
 > ```
 
-**Error 5. Access denied for user root@localhost | PHP | Laravel (Connection refused)**
+**Error 6. Access denied for user root@localhost | PHP | Laravel (Connection refused)**
 > Crear un usuario específico para la base de datos que se está usando (p. ex.: `danny`) y en el fichero `.env` asignar el host de la base de datos correctamente (en mi caso `DB_HOST=192.168.64.2`)
 
-**Error 6. Añadir rutas en el fichero: app/Http/Middleware/VerifyCsrfToken.php**
+**Error 7. Añadir rutas en el fichero: app/Http/Middleware/VerifyCsrfToken.php**
 > * https://www.positronx.io/laravel-ajax-example-tutorial/
 
 # Subir un proyecto local a GitHub
