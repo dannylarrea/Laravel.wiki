@@ -19,6 +19,9 @@
 >   php artisan serve
 >   ```
 - - - -
+
+## Extensión de VSC para escribir blade templates [https://marketplace.visualstudio.com/items?itemName=onecentlin.laravel-blade](Laravel Blade Snippets)
+
 ## Artisan CLI (Artisan is the name of the command-line interface included with Laravel)
 ```
 // Displaying Your Current Laravel Version
@@ -73,7 +76,6 @@ https://laravel.com/docs/8.x/migrations#running-migrations
 
 **INFO Vista `(ruta->controller->view)`**
 * https://laravel.com/docs/8.x/controllers
-
 
 **INFO Añadir ficheros: imágenes, .css, etc.**
 * https://laravel.com/docs/8.x/helpers#method-asset
