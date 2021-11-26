@@ -106,8 +106,12 @@ https://laravel.com/docs/8.x/migrations#running-migrations
 > `use Illuminate\Support\Facades\DB;`
 
 **Error 4. Añadir los controlador/es que se utilizan en el fichero de rutas (`web.php`):**
+
 > use App\Http\Controllers\NotaController;
+
 > use App\Http\Controllers\AuthorController;
+
+> ...
 
 **Error 5. Al crear las migraciones (migrations), se ha de haber creado antes la base de datos en phpMyAdmin**
 
