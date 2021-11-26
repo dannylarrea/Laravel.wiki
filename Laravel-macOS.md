@@ -20,7 +20,9 @@
 >   ```
 - - - -
 
-## Extensión de VSC para escribir blade templates [https://marketplace.visualstudio.com/items?itemName=onecentlin.laravel-blade](Laravel Blade Snippets)
+## Extensiones VSC
+
+Para escribir blade templates [Laravel Blade Snippets](https://marketplace.visualstudio.com/items?itemName=onecentlin.laravel-blade)
 
 ## Artisan CLI (Artisan is the name of the command-line interface included with Laravel)
 ```
