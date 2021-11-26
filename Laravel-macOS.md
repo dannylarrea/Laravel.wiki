@@ -105,9 +105,13 @@ https://laravel.com/docs/8.x/migrations#running-migrations
 **Error 3. Añadir en los controladores (en aquellos que realizan queries) la siguiente línea:**
 > `use Illuminate\Support\Facades\DB;`
 
-**Error 4. Al crear las migraciones (migrations), se ha de haber creado antes la base de datos en phpMyAdmin**
+**Error 4. Añadir los controlador/es que se utilizan en el fichero de rutas (`web.php`):**
+> use App\Http\Controllers\NotaController;
+> use App\Http\Controllers\AuthorController;
 
-**Error 5. The stream or file “/storage/logs/laravel.log” could not be opened: failed to open stream: Permission denied**
+**Error 5. Al crear las migraciones (migrations), se ha de haber creado antes la base de datos en phpMyAdmin**
+
+**Error 6. The stream or file “/storage/logs/laravel.log” could not be opened: failed to open stream: Permission denied**
 
 > ```
 > // Permisos (chmod ...) a los directorios:`
@@ -116,10 +120,10 @@ https://laravel.com/docs/8.x/migrations#running-migrations
 > ```
 
 
-**Error 6. Access denied for user root@localhost | PHP | Laravel (Connection refused)**
+**Error 7. Access denied for user root@localhost | PHP | Laravel (Connection refused)**
 > Crear un usuario específico para la base de datos que se está usando (p. ex.: `danny`) y en el fichero `.env` asignar el host de la base de datos correctamente (en mi caso `DB_HOST=192.168.64.2`)
 
-**Error 7. Añadir rutas en el fichero: app/Http/Middleware/VerifyCsrfToken.php**
+**Error 8. Añadir rutas en el fichero: app/Http/Middleware/VerifyCsrfToken.php**
 > * https://www.positronx.io/laravel-ajax-example-tutorial/
 
 # Subir un proyecto local a GitHub
