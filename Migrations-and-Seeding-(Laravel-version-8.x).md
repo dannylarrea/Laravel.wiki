@@ -70,7 +70,7 @@ class CreateBooksTable extends Migration
         Schema::create('books', function (Blueprint $table) {
             $table->id();
             $table->string('title');
-            $table->string('photo', 255)->nullable();
+            $table->string('bookcover', 255)->nullable();
             $table->unsignedBigInteger('author_id');
             $table->foreign('author_id')->references('id')->on('authors');
         });
@@ -167,7 +167,7 @@ class BookSeeder extends Seeder
         for ($i=0; $i < 5; $i++) { 
             DB::table('books')->insert([
                 'title' => 'título'.$i,
-                'title' => $i,
+                'author_id' => $i,
             ]);
         }
     }
