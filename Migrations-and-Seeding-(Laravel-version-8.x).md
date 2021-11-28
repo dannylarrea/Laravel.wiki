@@ -13,7 +13,7 @@ Migrations are like version control for your database, allowing your team to def
 php artisan make:model Author -mcr
 php artisan make:model Book -mcr
 ```
-**La nueva migración se colocará en el directorio `./database/migrations`**
+La nueva migración se colocará en el directorio `./database/migrations`
 ```php
 // Tabla autores
 <?php
