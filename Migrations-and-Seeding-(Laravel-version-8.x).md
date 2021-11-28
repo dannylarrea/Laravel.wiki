@@ -11,7 +11,8 @@
 ```bash
 // Crear modelo (model), controlador (-c), relación entre ambos (-r abreviatura de --resource) y migración (-m).
 // Por convenio el nombre del modelo ha de ir con la primera letra en mayúscula, en inglés y en singular.
-// El orden de ejecución de las migraciones es muy importante, ya que determinará la creación de la tabla en la base de datos y por ende comprobará que las referencias de las claves foráneas (FK) existan!!
+// El orden de ejecución de las migraciones es muy importante, ya que determinará la creación de la tabla en la base de datos
+// y por ende comprobará que las referencias de las claves foráneas (FK) existan!!
 php artisan make:model Author -mcr
 php artisan make:model Book -mcr
 ```
