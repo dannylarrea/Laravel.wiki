@@ -18,12 +18,6 @@ In web applications, one of the most common use-cases for storing files is stori
 
 **Ejemplo de uso:**
 
-Rutas
-
-```php
-Route::get('showbooks',[BookController::class,'index'])->name('showbooks');
-Route::post('insertbook',[BookController::class,'insert'])->name('insertbook');
-```
 Registrar un libro (título y portada), en particular se subirá el fichero de portada al servidor
 
 ```html
@@ -35,6 +29,12 @@ Registrar un libro (título y portada), en particular se subirá el fichero de p
         <input type="submit" value="insertar libro">
     </form>
 ```
+
+Ruta del atributo action `insertbook`
+```php
+Route::post('insertbook',[BookController::class,'insert'])->name('insertbook');
+```
+
 Se ha de llamar al método `store` con la ruta en la que desea `guardar` el archivo cargado:
 
 ```php
