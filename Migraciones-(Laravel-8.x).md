@@ -1,7 +1,6 @@
-## Documentación oficial
+- **Database: Migrations:** https://laravel.com/docs/8.x/migrations
 
-https://laravel.com/docs/8.x/migrations
-
+## Migraciones
 **Ejemplo de uso:**
 ```bash
 // Crear modelo (model), controlador (-c), relación entre ambos (-r abreviatura de --resource) y migración (-m).
@@ -82,7 +81,7 @@ class CreateBooksTable extends Migration
     }
 }
 ```
-```bash
+```
 // Running Migrations
 php artisan migrate
 
@@ -92,3 +91,5 @@ php artisan migrate:refresh
 // Drop All Tables & Migrate
 php artisan migrate:fresh
 ```
+
+- **Database: Seeding:** https://laravel.com/docs/8.x/seeding#writing-seeders
