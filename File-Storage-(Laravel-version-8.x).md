@@ -24,7 +24,7 @@ Rutas
 Route::get('showbooks',[BookController::class,'index'])->name('showbooks');
 Route::post('insertbook',[BookController::class,'insert'])->name('insertbook');
 ```
-Subir un registro de libro con portada
+Registrar un libro (título y portada), en particular se subirá el fichero de portada al servidor
 
 ```html
     <!--Blade Template-->
@@ -62,4 +62,17 @@ class BookController extends Controller
         return redirect()->route('showbooks');
     }
 }
+```
+
+## Deleting Files
+- https://laravel.com/docs/8.x/filesystem#deleting-files
+
+The `delete` method accepts a single filename or an array of files to delete:
+
+```php
+use Illuminate\Support\Facades\Storage;
+
+Storage::delete('file.jpg');
+
+Storage::delete(['file.jpg', 'file2.jpg']);
 ```
