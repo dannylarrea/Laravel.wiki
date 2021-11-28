@@ -3,7 +3,9 @@
 - https://laravel.com/docs/8.x/migrations
 - https://laravel.com/docs/8.x/migrations#available-column-types
 
-**Migrations are like version control for your database, allowing your team to define and share the application's database schema definition. If you have ever had to tell a teammate to manually add a column to their local database schema after pulling in your changes from source control, you've faced the problem that database migrations solve.**
+:arrow_right:
+
+Migrations are like version control for your database, allowing your team to define and share the application's database schema definition. If you have ever had to tell a teammate to manually add a column to their local database schema after pulling in your changes from source control, you've faced the problem that database migrations solve.
 
 
 **Ejemplo de uso:**
@@ -101,7 +103,9 @@ php artisan migrate:fresh
 **Database: Seeding**
 - https://laravel.com/docs/8.x/seeding#writing-seeders
 
-**Laravel includes the ability to seed your database with data using seed classes.**
+:arrow_right:
+
+Laravel includes the ability to seed your database with data using seed classes.
 
 **Ejemplo de uso:**
 ```bash
