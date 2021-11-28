@@ -120,6 +120,7 @@ Laravel incluye la capacidad de sembrar (seed) la base de datos del proyecto con
 namespace Database\Seeders;
 
 use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\DB;
 
 class AuthorSeeder extends Seeder
 {
@@ -148,6 +149,7 @@ class AuthorSeeder extends Seeder
 namespace Database\Seeders;
 
 use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\DB;
 
 class BookSeeder extends Seeder
 {
@@ -161,7 +163,7 @@ class BookSeeder extends Seeder
         for ($i=0; $i < 5; $i++) { 
             DB::table('books')->insert([
                 'title' => 'título'.$i,
-                'author_id' => $i,
+                'author_id' => $i+1,
             ]);
         }
     }
