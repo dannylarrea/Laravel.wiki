@@ -17,6 +17,7 @@ php artisan storage:link
 In web applications, one of the most common use-cases for storing files is storing user uploaded files such as photos and documents. Laravel makes it very easy to store uploaded files using the store method on an uploaded file instance.
 
 **Ejemplo de uso:**
+
 Rutas
 
 ```php
