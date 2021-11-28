@@ -109,8 +109,6 @@ php artisan migrate:fresh
 
 **Ejemplo de uso:**
 ```bash
-// Crear modelo (model), controlador (-c), relación entre ambos (-r abreviatura de --resource) y migración (-m).
-// Por convenio el nombre del modelo ha de ir con la primera letra en mayúscula, en inglés y en singular.
 php artisan make:seeder AuthorSeeder
 php artisan make:seeder BookSeeder
 ```
