@@ -134,9 +134,39 @@ https://laravel.com/docs/8.x/migrations#running-migrations
 **Error 8. Añadir rutas en el fichero: app/Http/Middleware/VerifyCsrfToken.php**
 > * https://www.positronx.io/laravel-ajax-example-tutorial/
 
-# Subir un proyecto local a GitHub
-### desde la web de github
-Creamos un nuevo repositorio en <https://github.com>. Le damos nombre, descripción, seleccionamos si va a ser un proyecto publico o privado si es el caso, y dejamos el check de crear README **sin marcar**. Al crear el repositorio GitHub nos indica una serie de comandos que hay que ejecutar para subir el proyecto local al repositorio creado.
+### Subir un proyecto Laravel de local a GitHub
+
+Creamos un nuevo repositorio en <https://github.com>. Le damos nombre, descripción, seleccionamos si va a ser un proyecto publico o privado y dejamos el check de crear README **sin marcar**. Al crear el repositorio GitHub nos indica una serie de comandos que hay que ejecutar para subir el proyecto local al repositorio creado. En lugar de ejecutar `git add README.md` se ha de ejecutar `git add .`
+
+Todos los proyectos de Laravel tienen por defecto un fichero llamado `.gitignore` en el directorio principal, que especifica lo siguiente:
+
+```
+/node_modules
+/public/hot
+/public/storage
+/storage/*.key
+/vendor
+.env
+.env.backup
+.phpunit.result.cache
+docker-compose.override.yml
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+/.idea
+/.vscode
+```
+
+Para que el desarrollo de un proyecto colaborativo sea exitoso cada integrante del equipo ha de realizar los siguientes pasos:
+
+1. clonar el repositorio (menos la persona quien creo el repo)
+
+2. instalar las dependencias que faltan mediante el comando `composer install`
+
+3. crear el fichero `.env` en el directorio principal del proyecto con el contenido pertinente
+
+4. finalmente, Laravel puede pedir que se ejecute el comando `php artisan key:generate` para generar una nueva variable de entorno APP_KEY
 
 
 ## Cosas de interés
