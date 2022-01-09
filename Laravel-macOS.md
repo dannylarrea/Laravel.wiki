@@ -134,7 +134,7 @@ https://laravel.com/docs/8.x/migrations#running-migrations
 **Error 8. Añadir rutas en el fichero: app/Http/Middleware/VerifyCsrfToken.php**
 > * https://www.positronx.io/laravel-ajax-example-tutorial/
 
-### Subir un proyecto Laravel de local a GitHub
+## Subir un proyecto Laravel de local a GitHub
 
 Creamos un nuevo repositorio en <https://github.com>. Le damos nombre, descripción, seleccionamos si va a ser un proyecto publico o privado y dejamos el check de crear README **sin marcar**. Al crear el repositorio GitHub nos indica una serie de comandos que hay que ejecutar para subir el proyecto local al repositorio creado. En lugar de ejecutar `git add README.md` se ha de ejecutar `git add .`
 
