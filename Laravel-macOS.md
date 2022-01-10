@@ -166,6 +166,8 @@ Para que el desarrollo de un proyecto colaborativo sea exitoso cada integrante d
 
 3. crear el fichero `.env` en el directorio principal del proyecto con el contenido pertinente
 
+4. crear la base de datos mediante migraciones o manualmente
+
 4. finalmente, Laravel puede pedir que se ejecute el comando `php artisan key:generate` para generar una nueva variable de entorno APP_KEY
 
 
