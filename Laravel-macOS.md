@@ -136,7 +136,15 @@ https://laravel.com/docs/8.x/migrations#running-migrations
 
 ## Subir un proyecto Laravel de local a GitHub
 
-Creamos un nuevo repositorio en <https://github.com>. Le damos nombre, descripción, seleccionamos si va a ser un proyecto publico o privado y dejamos el check de crear README **sin marcar**. Al crear el repositorio GitHub nos indica una serie de comandos que hay que ejecutar para subir el proyecto local al repositorio creado. En lugar de ejecutar `git add README.md` se ha de ejecutar `git add .`
+Creamos un nuevo repositorio en <https://github.com>. Le damos:
+
+- nombre
+- descripción
+- seleccionamos si va a ser un proyecto publico o privado
+- y dejamos el check de crear README **sin marcar**. 
+
+Al crear el repositorio GitHub nos indica una serie de comandos que hay que ejecutar para subir el proyecto local al repositorio creado. En lugar de ejecutar `git add README.md` se ha de ejecutar `git add .`
+
 
 Todos los proyectos de Laravel tienen por defecto un fichero llamado `.gitignore` en el directorio principal, que especifica lo siguiente:
 
@@ -158,19 +166,24 @@ yarn-error.log
 /.vscode
 ```
 
-<p style="color:red;">¿problema?</p>
+**Problema**
 
-Para que el desarrollo de un proyecto colaborativo sea exitoso cada integrante del equipo ha de realizar los siguientes pasos:
+- El directorio `/vendor` y el fichero `.env` no se encuentran disponibles en el repositorio...
 
-1. clonar el repositorio (menos la persona quien creo el repo)
 
-2. instalar las dependencias que faltan mediante el comando `composer install`
+**Solución**
 
-3. crear el fichero `.env` en el directorio principal del proyecto con el contenido pertinente
+- Para que el desarrollo de un proyecto colaborativo sea exitoso cada integrante del equipo ha de realizar los siguientes pasos:
 
-4. finalmente, Laravel puede pedir que se ejecute el comando `php artisan key:generate` para generar una nueva variable de entorno APP_KEY
-
-4. crear la base de datos mediante migraciones o manualmente
+  1_ clonar el repositorio (menos la persona quien creo el repo)
+  
+  2_ instalar las dependencias que faltan mediante el comando `composer install`
+  
+  3_ crear el fichero `.env` en el directorio principal del proyecto con el contenido pertinente
+  
+  4_ finalmente, Laravel puede pedir que se ejecute el comando `php artisan key:generate` para generar una nueva variable de entorno APP_KEY
+  
+  5_ crear la base de datos mediante migraciones o manualmente
 
 
 ## Otras cosas de interés
