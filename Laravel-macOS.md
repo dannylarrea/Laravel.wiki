@@ -136,7 +136,8 @@ https://laravel.com/docs/8.x/migrations#running-migrations
 
 ## Subir un proyecto Laravel de local a GitHub
 
-Creamos un nuevo repositorio en <https://github.com>. Le damos:
+
+Creamos un nuevo repositorio en <https://github.com>. Asignamos:
 
 - nombre
 - descripción
@@ -145,6 +146,7 @@ Creamos un nuevo repositorio en <https://github.com>. Le damos:
 
 Al crear el repositorio GitHub nos indica una serie de comandos que hay que ejecutar para subir el proyecto local al repositorio creado. En lugar de ejecutar `git add README.md` se ha de ejecutar `git add .`
 
+**Fichero `.gitignore`**
 
 Todos los proyectos de Laravel tienen por defecto un fichero llamado `.gitignore` en el directorio principal, que especifica lo siguiente:
 
