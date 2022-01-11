@@ -158,6 +158,8 @@ yarn-error.log
 /.vscode
 ```
 
+<p style="color:red;">¿problema?</p>
+
 Para que el desarrollo de un proyecto colaborativo sea exitoso cada integrante del equipo ha de realizar los siguientes pasos:
 
 1. clonar el repositorio (menos la persona quien creo el repo)
@@ -171,7 +173,7 @@ Para que el desarrollo de un proyecto colaborativo sea exitoso cada integrante d
 4. crear la base de datos mediante migraciones o manualmente
 
 
-## Cosas de interés
+## Otras cosas de interés
 ```
 //eliminar directorio y contenidos de este
 rm -rf nombre_directorio
