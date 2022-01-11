@@ -135,7 +135,7 @@ Puntos a tener en cuenta:
 **Error 8. Añadir rutas en el fichero: app/Http/Middleware/VerifyCsrfToken.php**
 > * https://www.positronx.io/laravel-ajax-example-tutorial/
 
-## Subir un proyecto Laravel de local a GitHub
+## Subir un proyecto local de Laravel a GitHub
 
 
 Creamos un nuevo repositorio en <https://github.com>. Asignamos:
