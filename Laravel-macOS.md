@@ -175,17 +175,17 @@ yarn-error.log
 
 **Solución**
 
-- Para que el desarrollo de un proyecto colaborativo sea exitoso cada integrante del equipo ha de realizar los siguientes pasos:
+Para que el desarrollo de un proyecto colaborativo sea exitoso cada integrante del equipo ha de realizar los siguientes pasos:
 
-  1_ clonar el repositorio (menos la persona quien creo el repo)
+  1. clonar el repositorio (menos la persona quien creo el repo)
   
-  2_ instalar las dependencias que faltan mediante el comando `composer install`
+  2. instalar las dependencias que faltan mediante el comando `composer install`
   
-  3_ crear el fichero `.env` en el directorio principal del proyecto con el contenido pertinente
+  3. crear el fichero `.env` en el directorio principal del proyecto con el contenido pertinente (se puede utilizar el fichero `.env.example` para generar el `.env`)
   
-  4_ finalmente, Laravel puede pedir que se ejecute el comando `php artisan key:generate` para generar una nueva variable de entorno APP_KEY
+  4. finalmente, Laravel puede pedir que se ejecute el comando `php artisan key:generate` para generar una nueva variable de entorno APP_KEY
   
-  5_ crear la base de datos mediante migraciones o manualmente
+  5. crear la base de datos mediante migraciones o manualmente
 
 
 ## Otras cosas de interés
