@@ -181,6 +181,8 @@ Para que el desarrollo de un proyecto colaborativo sea exitoso cada integrante d
   1. clonar el repositorio (menos la persona quien creo el repo)
   
   2. instalar las dependencias que faltan mediante el comando `composer install`
+
+     > puede que, por problemas de compatibilidad, nos pida correr el comando`composer update`
   
   3. crear el fichero `.env` en el directorio principal del proyecto con el contenido pertinente (se puede utilizar el fichero `.env.example` para generar el `.env`)
   
